@@ -5,6 +5,9 @@
 **Furry 爱好者 / 毛摄 / 开源独立开发者**  
 致力于为 Furry 兽圈、毛摄、画师与兽装同好打造 **永久免费 · 无广告 · 免登录 · 100% 浏览器本地运行** 的实用开源小工具与创意网页 ✨
 
+[![LingXi总站](https://img.shields.io/badge/🌐_LingXi_Furry_开源总站-一站直达-111827?style=for-the-badge)](https://lingxi-fur.github.io/)
+[![统一反馈许愿中心](https://img.shields.io/badge/💬_免登录反馈_/_功能许愿中心-点此直达-f97316?style=for-the-badge)](https://lingxi-fur.github.io/#feedback)
+
 [![FurKit](https://img.shields.io/badge/🐾_FurKit_12合1工具箱-立即使用-f59e0b?style=for-the-badge)](https://lingxi-fur.github.io/furkit/)
 [![PawBoard](https://img.shields.io/badge/🎨_PawBoard_网页PureRef-打开画板-10b981?style=for-the-badge)](https://lingxi-fur.github.io/pawboard/)
 [![PawTuber](https://img.shields.io/badge/🎙️_PawTuber_直播桌宠-即开即玩-6366f1?style=for-the-badge)](https://lingxi-fur.github.io/pawtuber/)
@@ -20,7 +23,7 @@
 
 | 项目 | 一句话介绍 | 核心亮点 | 直达 |
 | :--- | :--- | :--- | :---: |
-| **🐾 [FurKit · 毛毛工具箱](https://github.com/LingXi-fur/furkit)** | **12 合 1** 兽圈全场景本地离线 PWA 工具箱 | 毛选片（视觉自动分毛 + RAW 预览 + 捞毛拼图 + LR `.XMP`）、徕卡画框防盗、约稿排单公示图、毛毛电子名片、兽聚日程拼房、毛料色号配对、兽设卡、毛爪板、无料 A4 拼版、护耳头像、出毛清单、兽装养护 | [**🌐 打开 →**](https://lingxi-fur.github.io/furkit/) |
+| **🐾 [FurKit · 毛毛工具箱](https://github.com/LingXi-fur/furkit)** | **12 合 1** 兽圈全场景本地离线 PWA 工具箱 | 毛选片（视觉自动分毛 + RAW 预览 + 捞毛拼图 + LR `.XMP`）、徕卡画框防盗、约稿排单公示图、毛毛电子名片、兽聚日程拼房、毛料色号配对、兽设卡、毛爪板、无料 A4 拼版、护耳头像、出毛清单、兽装养护，支持 **⌘K 全局快搜 & 全站本地数据一键备份迁移** | [**🌐 打开 →**](https://lingxi-fur.github.io/furkit/) |
 | **🎨 [PawBoard · 无限灵感板](https://github.com/LingXi-fur/pawboard)** | 开源 **网页版 PureRef** 无限参考画板 | 电脑/iPad 打开即用，支持 `⌘V / Ctrl+V` 直接贴图、滚轮丝滑缩放、水平镜像 (`H`)、灰度明度检查 (`G`)、点图吸色色卡 (`I`)、一键整齐排布 (`P`) 与 `2400px` 高清合图导出 | [**🌐 打开 →**](https://lingxi-fur.github.io/pawboard/) |
 | **🎙️ [PawTuber · 毛爪桌宠](https://github.com/LingXi-fur/pawtuber)** | 互动 Bongo 兽设桌宠 & **OBS 透明底 PNGTuber** | 6 物种矢量捏脸（狐/狼/柴/猫/兔/龙）、异瞳配色、鼻子可 Boop、本地麦克风声控开口、5 款拍爪道具（含单反相机闪光 & 数位板控笔）、支持自传 PNG 与一键 6 表情贴纸包 | [**🌐 打开 →**](https://lingxi-fur.github.io/pawtuber/) |
 | **🃏 [FurDex · 3D 镭射闪卡](https://github.com/LingXi-fur/furdex)** | **3D 彩虹全息** 双面兽设集换闪卡工坊 | 鼠标倾斜 3D 彩虹反光、180° 翻转查看六维雷达档案与社媒认领、10 物种基因融合抽卡、300 DPI `63×88mm` 实体无料闪卡 PNG 与 3 秒 WebM 扫光动图录制 | [**🌐 打开 →**](https://lingxi-fur.github.io/furdex/) |
@@ -33,6 +36,6 @@
 
 1. **隐私第一**：所有拍摄原片、未公开兽设图、通讯录与麦克风音频均在浏览器本地内存中处理，**零服务器上传、零追踪统计**。
 2. **开箱即用**：基于 Vue 3 + TypeScript + Vite + Canvas/Web Audio 构建，直接托管在 GitHub Pages，免安装、免注册、永久免费。
-3. **社区共建**：每个项目都开启了 **GitHub Discussions 交流区** 与 **Issue 许愿模板**，非常欢迎同好提 Bug、反馈相机 RAW 兼容、许愿新工具或提交 PR！
+3. **双轨反馈 & 社区共建**：每个项目均开启了 **GitHub Discussions 交流区** 与 **Issue 许愿模板**；没有 GitHub 账号也没关系，打开 **[统一反馈与许愿中心](https://lingxi-fur.github.io/#feedback)** 即可 1 键生成带环境参数的反馈单发到 QQ / 小红书 / B 站 / 微博！
 
-> 💬 有任何想法、新工具点子或合作交流，欢迎直接前往任意项目的 **Discussions** 留言，觉得好用也欢迎点个免费的 **⭐ Star**！
+> 💬 有任何想法、新工具点子或合作交流，欢迎前往 **[LingXi 开源总站反馈中心](https://lingxi-fur.github.io/#feedback)** 或任意项目的 **Discussions** 留言，觉得好用也欢迎点个免费的 **⭐ Star**！
