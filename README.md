@@ -10,6 +10,7 @@
 [![PawTuber](https://img.shields.io/badge/🎙️_PawTuber_直播桌宠-即开即玩-6366f1?style=for-the-badge)](https://lingxi-fur.github.io/pawtuber/)
 [![FurDex](https://img.shields.io/badge/🃏_FurDex_3D镭射闪卡-在线捏卡-ec4899?style=for-the-badge)](https://lingxi-fur.github.io/furdex/)
 [![PawBeats](https://img.shields.io/badge/🎵_PawBeats_毛毛节奏乐队-开演蹦迪-06b6d4?style=for-the-badge)](https://lingxi-fur.github.io/pawbeats/)
+[![PawPixel](https://img.shields.io/badge/👾_PawPixel_12kB零依赖像素动图-极速秒开-a855f7?style=for-the-badge)](https://lingxi-fur.github.io/pawpixel/)
 
 </div>
 
@@ -24,6 +25,7 @@
 | **🎙️ [PawTuber · 毛爪桌宠](https://github.com/LingXi-fur/pawtuber)** | 互动 Bongo 兽设桌宠 & **OBS 透明底 PNGTuber** | 6 物种矢量捏脸（狐/狼/柴/猫/兔/龙）、异瞳配色、鼻子可 Boop、本地麦克风声控开口、5 款拍爪道具（含单反相机闪光 & 数位板控笔）、支持自传 PNG 与一键 6 表情贴纸包 | [**🌐 打开 →**](https://lingxi-fur.github.io/pawtuber/) |
 | **🃏 [FurDex · 3D 镭射闪卡](https://github.com/LingXi-fur/furdex)** | **3D 彩虹全息** 双面兽设集换闪卡工坊 | 鼠标倾斜 3D 彩虹反光、180° 翻转查看六维雷达档案与社媒认领、10 物种基因融合抽卡、300 DPI `63×88mm` 实体无料闪卡 PNG 与 3 秒 WebM 扫光动图录制 | [**🌐 打开 →**](https://lingxi-fur.github.io/furdex/) |
 | **🎵 [PawBeats · 毛毛节奏乐队](https://github.com/LingXi-fur/pawbeats)** | Furry 萌宠互动编曲音乐盒（五声音阶） | 5 只动效毛毛随节拍蹦迪张嘴、五声音阶怎么点都好听、`A~G` 键实时即兴弹奏、支持一键导出真实 `.wav` 背景音乐与神曲分享链接 | [**🌐 打开 →**](https://lingxi-fur.github.io/pawbeats/) |
+| **👾 [PawPixel · 极简像素动图工坊](https://github.com/LingXi-fur/pawpixel)** | **零依赖 `<13kB` 极致轻量化**像素兽设与 GIF 工坊 | 零框架纯 TS + 手写 LZW GIF89a 编码器：左右镜像绘图、一键全局换毛色、洋葱皮多帧动画、照片转像素、导出真透明动态 GIF 与拼豆图纸 | [**🌐 打开 →**](https://lingxi-fur.github.io/pawpixel/) |
 
 ---
 
