@@ -15,6 +15,7 @@
 [![PawBeats](https://img.shields.io/badge/🎵_PawBeats_毛毛节奏乐队-开演蹦迪-06b6d4?style=for-the-badge)](https://lingxi-fur.github.io/pawbeats/)
 [![PawPixel](https://img.shields.io/badge/👾_PawPixel_12kB零依赖像素动图-极速秒开-a855f7?style=for-the-badge)](https://lingxi-fur.github.io/pawpixel/)
 [![FurSoul](https://img.shields.io/badge/🧬_FurSoul_兽魂测试_&_破冰转盘-30秒出图-f43f5e?style=for-the-badge)](https://lingxi-fur.github.io/fursoul/)
+[![PawGlow](https://img.shields.io/badge/✨_PawGlow_9.7kB应援荧光灯牌-全屏举牌-22d3ee?style=for-the-badge)](https://lingxi-fur.github.io/pawglow/)
 
 </div>
 
@@ -24,13 +25,14 @@
 
 | 项目 | 一句话介绍 | 核心亮点 | 直达 |
 | :--- | :--- | :--- | :---: |
-| **🐾 [FurKit · 毛毛工具箱](https://github.com/LingXi-fur/furkit)** | **12 合 1** 兽圈全场景本地离线 PWA 工具箱 | 毛选片（视觉自动分毛 + RAW 预览 + 捞毛拼图 + LR `.XMP`）、徕卡画框防盗、约稿排单公示图、毛毛电子名片、兽聚日程拼房、毛料色号配对、兽设卡、毛爪板、无料 A4 拼版、护耳头像、出毛清单、兽装养护，支持 **⌘K 全局快搜 & 全站本地数据一键备份迁移** | [**🌐 打开 →**](https://lingxi-fur.github.io/furkit/) |
+| **🐾 [FurKit · 毛毛工具箱](https://github.com/LingXi-fur/furkit)** | **12 合 1** 兽圈全场景本地离线 PWA 工具箱 (`v1.5`) | 毛选片（视觉分毛 + RAW 预览 + **全展返图进度看板 & 私信话术 + CSV** + LR `.XMP`）、徕卡画框（支持 **自定义透明 PNG 签名徽标**）、约稿排单、电子名片、兽聚日程、毛料配对、兽设卡、毛爪板、无料拼版、护耳头像、出毛清单、兽装养护与 **全站本地数据一键备份迁移** | [**🌐 打开 →**](https://lingxi-fur.github.io/furkit/) |
 | **🎨 [PawBoard · 无限灵感板](https://github.com/LingXi-fur/pawboard)** | 开源 **网页版 PureRef** 无限参考画板 | 电脑/iPad 打开即用，支持 `⌘V / Ctrl+V` 直接贴图、滚轮丝滑缩放、水平镜像 (`H`)、灰度明度检查 (`G`)、点图吸色色卡 (`I`)、一键整齐排布 (`P`) 与 `2400px` 高清合图导出 | [**🌐 打开 →**](https://lingxi-fur.github.io/pawboard/) |
 | **🎙️ [PawTuber · 毛爪桌宠](https://github.com/LingXi-fur/pawtuber)** | 互动 Bongo 兽设桌宠 & **OBS 透明底 PNGTuber** | 6 物种矢量捏脸（狐/狼/柴/猫/兔/龙）、异瞳配色、鼻子可 Boop、本地麦克风声控开口、5 款拍爪道具（含单反相机闪光 & 数位板控笔）、支持自传 PNG 与一键 6 表情贴纸包 | [**🌐 打开 →**](https://lingxi-fur.github.io/pawtuber/) |
 | **🃏 [FurDex · 3D 镭射闪卡](https://github.com/LingXi-fur/furdex)** | **3D 彩虹全息** 双面兽设集换闪卡工坊 | 鼠标倾斜 3D 彩虹反光、180° 翻转查看六维雷达档案与社媒认领、10 物种基因融合抽卡、300 DPI `63×88mm` 实体无料闪卡 PNG 与 3 秒 WebM 扫光动图录制 | [**🌐 打开 →**](https://lingxi-fur.github.io/furdex/) |
 | **🎵 [PawBeats · 毛毛节奏乐队](https://github.com/LingXi-fur/pawbeats)** | Furry 萌宠互动编曲音乐盒（五声音阶） | 5 只动效毛毛随节拍蹦迪张嘴、五声音阶怎么点都好听、`A~G` 键实时即兴弹奏、支持一键导出真实 `.wav` 背景音乐与神曲分享链接 | [**🌐 打开 →**](https://lingxi-fur.github.io/pawbeats/) |
-| **👾 [PawPixel · 极简像素动图工坊](https://github.com/LingXi-fur/pawpixel)** | **零依赖 `<13kB` 极致轻量化**像素兽设与 GIF 工坊 | 零框架纯 TS + 手写 LZW GIF89a 编码器：左右镜像绘图、一键全局换毛色、洋葱皮多帧动画、照片转像素、导出真透明动态 GIF 与拼豆图纸 | [**🌐 打开 →**](https://lingxi-fur.github.io/pawpixel/) |
+| **👾 [PawPixel · 极简像素动图工坊](https://github.com/LingXi-fur/pawpixel)** | **零依赖 `15.5 kB` 极致轻量化**像素动图与拼豆色号工坊 (`v1.1`) | 零框架纯 TS + 手写 LZW GIF89a + **44 色 Mard/Artkal CIE Lab 拼豆色号匹配 & 一键吸附豆色 & 采购清单**、6 套眨眼兽设模板、照片转像素与真透明动态 GIF | [**🌐 打开 →**](https://lingxi-fur.github.io/pawpixel/) |
 | **🧬 [FurSoul · 兽魂图谱 & 破冰转盘](https://github.com/LingXi-fur/fursoul)** | **零依赖 16 型兽魂实验室** & 兽聚拍毛破冰转盘 | 12 题测出 16 型灵魂物种与六维雷达、双人 CP 契合度鉴定、一键保存 `1080p` 鉴定海报 PNG、60fps 拍毛 Pose / 面基破冰霓虹转盘与画师兽设灵感盲盒 | [**🌐 打开 →**](https://lingxi-fur.github.io/fursoul/) |
+| **✨ [PawGlow · 兽聚应援荧光灯牌](https://github.com/LingXi-fur/pawglow)** | **零依赖 `9.75 kB` 极致轻量化**兽聚夜场灯牌 & 声控棒 | 手机秒变全屏 LED 滚动弹幕、发光毛爪荧光棒、本地麦克风声控 40 柱电音光环、暗场找人信标、触屏霓虹爪粒子与防息屏 WakeLock | [**🌐 打开 →**](https://lingxi-fur.github.io/pawglow/) |
 
 ---
 
