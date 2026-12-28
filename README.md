@@ -17,6 +17,7 @@
 [![FurSoul](https://img.shields.io/badge/🧬_FurSoul_兽魂测试_&_破冰转盘-30秒出图-f43f5e?style=for-the-badge)](https://lingxi-fur.github.io/fursoul/)
 [![PawGlow](https://img.shields.io/badge/✨_PawGlow_9.7kB应援荧光灯牌-全屏举牌-22d3ee?style=for-the-badge)](https://lingxi-fur.github.io/pawglow/)
 [![PawGotchi](https://img.shields.io/badge/🕹️_PawGotchi_13kB电子兽崽掌机-领养云养毛-8b5cf6?style=for-the-badge)](https://lingxi-fur.github.io/pawgotchi/)
+[![FurWeave](https://img.shields.io/badge/🧶_FurWeave_10kB无缝印花壁纸-一键2K导出-38bdf8?style=for-the-badge)](https://lingxi-fur.github.io/furweave/)
 
 </div>
 
@@ -35,6 +36,7 @@
 | **🧬 [FurSoul · 兽魂图谱 & 破冰转盘](https://github.com/LingXi-fur/fursoul)** | **零依赖 16 型兽魂实验室** & 兽聚拍毛破冰转盘 | 12 题测出 16 型灵魂物种与六维雷达、双人 CP 契合度鉴定、一键保存 `1080p` 鉴定海报 PNG、60fps 拍毛 Pose / 面基破冰霓虹转盘与画师兽设灵感盲盒 | [**🌐 打开 →**](https://lingxi-fur.github.io/fursoul/) |
 | **✨ [PawGlow · 兽聚应援荧光灯牌](https://github.com/LingXi-fur/pawglow)** | **零依赖 `9.75 kB` 极致轻量化**兽聚夜场灯牌 & 声控棒 | 手机秒变全屏 LED 滚动弹幕、发光毛爪荧光棒、本地麦克风声控 40 柱电音光环、暗场找人信标、触屏霓虹爪粒子与防息屏 WakeLock | [**🌐 打开 →**](https://lingxi-fur.github.io/pawglow/) |
 | **🕹️ [PawGotchi · 掌上电子兽崽养成机](https://github.com/LingXi-fur/pawgotchi)** | **零依赖 `13.68 kB` 复古果冻掌机** Furry 电子宠物 | 6 款透明果冻外壳 + 全彩/复古绿屏切换、6 物种自定义毛色异瞳、喂珍珠奶茶/刷毛、内置 8-bit 接星星小游戏、三阶进化戴皇冠、1080p 领养证书与好友云串门链接 | [**🌐 打开 →**](https://lingxi-fur.github.io/pawgotchi/) |
+| **🧶 [FurWeave · 兽设无缝印花壁纸](https://github.com/LingXi-fur/furweave)** | **零依赖 `10.58 kB` 数学绝对无缝** 印花 & 2K 壁纸工坊 | 3×3 环绕无缝算法、兽设图自动吸 4 色、7 兽圈图腾或自传透明头像平铺、一键无水印导出手机锁屏 (`1080×2400`) / 2K 桌面 / 社媒头图与印刷级 `1024px` Tile | [**🌐 打开 →**](https://lingxi-fur.github.io/furweave/) |
 
 ---
 
