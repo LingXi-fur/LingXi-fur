@@ -15,15 +15,17 @@
 
 兽聚散场了，怎么让每只毛毛挑到喜欢的那张，又不漏掉谁的返图？
 
-我写了 **[FurKit](https://lingxi-fur.github.io/furkit/)**。把带编号的小样发给朋友，对方报个号，我就能找到原片，记下返图进度。
+我写了 **[FurKit 毛毛工具箱](https://lingxi-fur.github.io/furkit/)**。开拍前亮个短码，回家用[毛选片](https://lingxi-fur.github.io/furkit/#furselect)发带编号的小样。两只毛毛都选了同一张合照，我只用修一次，返图时还能挨个打勾。
 
 [FurKit 源码](https://github.com/LingXi-fur/furkit)　·　[全部工具](https://lingxi-fur.github.io/)　·　[许个愿](https://lingxi-fur.github.io/#feedback)
 
 ### 让你的兽设动起来
 
-- **画一只**　用 [PawBoard](https://lingxi-fur.github.io/pawboard/) 摆参考图、取色，再用 [PawPixel](https://lingxi-fur.github.io/pawpixel/) 画一张会眨眼的像素表情。
-- **带去兽聚**　用 [FurDex](https://lingxi-fur.github.io/furdex/) 做张镭射闪卡，用 [FurWeave](https://lingxi-fur.github.io/furweave/) 排印花，用 [PawSnap](https://lingxi-fur.github.io/pawsnap/) 冲印复古拍立得与人生四格，天黑了就举起 [PawGlow](https://lingxi-fur.github.io/pawglow/) 灯牌。
-- **一起玩**　用 [FurSoul](https://lingxi-fur.github.io/fursoul/) 抽个拍照姿势，去 [PawBeats](https://lingxi-fur.github.io/pawbeats/) 组乐队，让 [PawTuber](https://lingxi-fur.github.io/pawtuber/) 陪你直播，或在 [PawGotchi](https://lingxi-fur.github.io/pawgotchi/) 养一只电子兽崽。
+**[来捏一只自己的毛毛 ↗](https://lingxi-fur.github.io/studio/)**　从我这只小鱼龙开始，换双眼睛、挑个嘴型。配好一次颜色，就能去 [PawTuber](https://lingxi-fur.github.io/pawtuber/) 当桌宠，去 [PawGotchi](https://lingxi-fur.github.io/pawgotchi/) 串门，用 [FurWeave](https://lingxi-fur.github.io/furweave/) 铺满手机壁纸，或者举起 [PawGlow](https://lingxi-fur.github.io/pawglow/) 灯牌。
+
+- **镜头前不知道摆什么动作？**　去 [FurSoul 抽个姿势](https://lingxi-fur.github.io/fursoul/#pose)，可以选坐姿和无接触。拍完用 [PawSnap](https://lingxi-fur.github.io/pawsnap/) 拼人生四格，耳朵和尾巴都能留住。
+- **想做点能带去兽聚的小东西？**　[FurDex](https://lingxi-fur.github.io/furdex/) 能把不同角色的双面闪卡排在同一张 A4 上。[PawPixel](https://lingxi-fur.github.io/pawpixel/) 能画像素表情，还能帮我算出拼豆缺哪几色、各缺几颗。
+- **想一起创作？**　用 [PawBoard](https://lingxi-fur.github.io/pawboard/) 整理约稿参考，交给画师前勾掉私人图片。也可以去 [PawBeats](https://lingxi-fur.github.io/pawbeats/) 组一支毛毛乐队，旁边有人休息时用[无声排练](https://lingxi-fur.github.io/pawbeats/?practice=1)。
 
 <details>
 <summary>翻看这 11 个项目的源码</summary>
