@@ -22,13 +22,13 @@
 ### 让你的兽设动起来
 
 - **画一只**　用 [PawBoard](https://lingxi-fur.github.io/pawboard/) 摆参考图、取色，再用 [PawPixel](https://lingxi-fur.github.io/pawpixel/) 画一张会眨眼的像素表情。
-- **带去兽聚**　用 [FurDex](https://lingxi-fur.github.io/furdex/) 做张镭射闪卡，用 [FurWeave](https://lingxi-fur.github.io/furweave/) 排印花，天黑了就举起 [PawGlow](https://lingxi-fur.github.io/pawglow/) 灯牌。
+- **带去兽聚**　用 [FurDex](https://lingxi-fur.github.io/furdex/) 做张镭射闪卡，用 [FurWeave](https://lingxi-fur.github.io/furweave/) 排印花，用 [PawSnap](https://lingxi-fur.github.io/pawsnap/) 冲印复古拍立得与人生四格，天黑了就举起 [PawGlow](https://lingxi-fur.github.io/pawglow/) 灯牌。
 - **一起玩**　用 [FurSoul](https://lingxi-fur.github.io/fursoul/) 抽个拍照姿势，去 [PawBeats](https://lingxi-fur.github.io/pawbeats/) 组乐队，让 [PawTuber](https://lingxi-fur.github.io/pawtuber/) 陪你直播，或在 [PawGotchi](https://lingxi-fur.github.io/pawgotchi/) 养一只电子兽崽。
 
 <details>
-<summary>翻看这 10 个项目的源码</summary>
+<summary>翻看这 11 个项目的源码</summary>
 
-[毛毛工具箱](https://github.com/LingXi-fur/furkit) · [参考画板](https://github.com/LingXi-fur/pawboard) · [像素动图](https://github.com/LingXi-fur/pawpixel) · [镭射闪卡](https://github.com/LingXi-fur/furdex) · [无缝印花](https://github.com/LingXi-fur/furweave)<br>
+[毛毛工具箱](https://github.com/LingXi-fur/furkit) · [复古拍立得](https://github.com/LingXi-fur/pawsnap) · [参考画板](https://github.com/LingXi-fur/pawboard) · [像素动图](https://github.com/LingXi-fur/pawpixel) · [镭射闪卡](https://github.com/LingXi-fur/furdex) · [无缝印花](https://github.com/LingXi-fur/furweave)<br>
 [应援灯牌](https://github.com/LingXi-fur/pawglow) · [拍照转盘](https://github.com/LingXi-fur/fursoul) · [节奏乐队](https://github.com/LingXi-fur/pawbeats) · [直播挂件](https://github.com/LingXi-fur/pawtuber) · [电子兽崽](https://github.com/LingXi-fur/pawgotchi)
 
 </details>
