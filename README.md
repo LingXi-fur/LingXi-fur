@@ -17,7 +17,7 @@
 
 我写了 **[FurKit 毛毛工具箱](https://lingxi-fur.github.io/furkit/)**。开拍前亮个短码，回家用[毛选片](https://lingxi-fur.github.io/furkit/#furselect)发带编号的小样。两只毛毛都选了同一张合照，我只用修一次，返图时还能挨个打勾。
 
-[FurKit 源码](https://github.com/LingXi-fur/furkit)　·　[全部工具](https://lingxi-fur.github.io/)　·　[许个愿](https://lingxi-fur.github.io/#feedback)
+[FurKit 源码](https://github.com/LingXi-fur/furkit)　·　[试试三个例子](https://lingxi-fur.github.io/try/)　·　[全部 11 个工具](https://lingxi-fur.github.io/)　·　[许个愿](https://lingxi-fur.github.io/#feedback)
 
 ### 让你的兽设动起来
 
