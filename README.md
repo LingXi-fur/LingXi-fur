@@ -21,7 +21,7 @@
 
 ### 让你的兽设动起来
 
-**[来捏一只自己的毛毛 ↗](https://lingxi-fur.github.io/studio/)**　从我这只小鱼龙开始，换双眼睛、挑个嘴型。配好一次颜色，就能去 [PawTuber](https://lingxi-fur.github.io/pawtuber/) 当桌宠，去 [PawGotchi](https://lingxi-fur.github.io/pawgotchi/) 串门，用 [FurWeave](https://lingxi-fur.github.io/furweave/) 铺满手机壁纸，或者举起 [PawGlow](https://lingxi-fur.github.io/pawglow/) 灯牌。
+**[来捏一只自己的毛毛 ↗](https://lingxi-fur.github.io/studio/)**　从我这只小鱼龙开始，换双眼睛、挑个嘴型。配好一次颜色，就能去 [PawTuber](https://lingxi-fur.github.io/pawtuber/) 当桌宠，去 [PawGotchi](https://lingxi-fur.github.io/pawgotchi/) 串门，用 [FurWeave](https://lingxi-fur.github.io/furweave/) 铺满手机壁纸、举起 [PawGlow](https://lingxi-fur.github.io/pawglow/) 灯牌，还能直接带进 [PawPixel](https://lingxi-fur.github.io/pawpixel/) 做像素拼豆、[FurDex](https://lingxi-fur.github.io/furdex/) 出 3D 闪卡，或者在 [FurKit 毛料库](https://lingxi-fur.github.io/furkit/#furpalette) 找最接近的毛料编号。
 
 - **镜头前不知道摆什么动作？**　去 [FurSoul 抽个姿势](https://lingxi-fur.github.io/fursoul/#pose)，可以选坐姿和无接触。拍完用 [PawSnap](https://lingxi-fur.github.io/pawsnap/) 拼人生四格，耳朵和尾巴都能留住。
 - **想做点能带去兽聚的小东西？**　[FurDex](https://lingxi-fur.github.io/furdex/) 能把不同角色的双面闪卡排在同一张 A4 上。[PawPixel](https://lingxi-fur.github.io/pawpixel/) 能画像素表情，还能帮我算出拼豆缺哪几色、各缺几颗。
